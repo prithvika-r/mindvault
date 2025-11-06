@@ -1,0 +1,110 @@
+{
+  "goal": "cybersecurity_analyst",
+  "start_date": "2025-11-07",
+  "generated_on": "2025-11-07",
+  "phases": [
+    {
+      "name": "Prerequisites",
+      "description": "Build foundational knowledge",
+      "start_date": "2025-11-07",
+      "resources": [
+        {
+          "type": "course",
+          "name": "Networking Fundamentals",
+          "duration_weeks": 4,
+          "status": "pending"
+        },
+        {
+          "type": "course",
+          "name": "Operating Systems Fundamentals",
+          "duration_weeks": 4,
+          "status": "pending"
+        },
+        {
+          "type": "course",
+          "name": "Programming Basics Fundamentals",
+          "duration_weeks": 4,
+          "status": "pending"
+        }
+      ],
+      "end_date": "2026-01-29"
+    },
+    {
+      "name": "Phase 1: Networking Fundamentals",
+      "description": "Course: Networking Fundamentals",
+      "start_date": "2026-01-30",
+      "resources": [
+        {
+          "type": "course",
+          "name": "Networking Fundamentals",
+          "duration_weeks": 5,
+          "difficulty": "beginner",
+          "status": "pending"
+        }
+      ],
+      "end_date": "2026-03-05"
+    },
+    {
+      "name": "Phase 2: Introduction to Cybersecurity",
+      "description": "Course: Introduction to Cybersecurity",
+      "start_date": "2026-03-06",
+      "resources": [
+        {
+          "type": "course",
+          "name": "Introduction to Cybersecurity",
+          "duration_weeks": 4,
+          "difficulty": "beginner",
+          "status": "pending"
+        }
+      ],
+      "end_date": "2026-04-02"
+    },
+    {
+      "name": "Phase 3: Security Lab Setup",
+      "description": "Project: Security Lab Setup",
+      "start_date": "2026-04-03",
+      "resources": [
+        {
+          "type": "project",
+          "name": "Security Lab Setup",
+          "duration_weeks": 2,
+          "difficulty": "intermediate",
+          "status": "pending"
+        }
+      ],
+      "end_date": "2026-04-16"
+    },
+    {
+      "name": "Phase 4: Ethical Hacking",
+      "description": "Course: Ethical Hacking",
+      "start_date": "2026-04-17",
+      "resources": [
+        {
+          "type": "course",
+          "name": "Ethical Hacking",
+          "duration_weeks": 8,
+          "difficulty": "intermediate",
+          "status": "pending"
+        }
+      ],
+      "end_date": "2026-06-11"
+    },
+    {
+      "name": "Phase 5: CompTIA Security+",
+      "description": "Certification: CompTIA Security+",
+      "start_date": "2026-06-12",
+      "resources": [
+        {
+          "type": "certification",
+          "name": "CompTIA Security+",
+          "duration_weeks": 10,
+          "difficulty": "advanced",
+          "status": "pending"
+        }
+      ],
+      "end_date": "2026-08-20"
+    }
+  ],
+  "end_date": "2026-08-20",
+  "total_duration_weeks": 42
+}
